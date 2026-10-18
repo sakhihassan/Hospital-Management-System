@@ -2,7 +2,6 @@
 #ifndef HOSPITAL_H
 #define HOSPITAL_H
 
-
 struct Patient
 {
     int id;
@@ -11,7 +10,6 @@ struct Patient
     int doctorId;
     char diagnosis[100];
 };
-
 
 struct Doctor
 {

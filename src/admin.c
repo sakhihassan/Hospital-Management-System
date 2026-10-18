@@ -123,7 +123,7 @@ void adminPortal()
                                 scanf("%d", &patients[patientCount].doctorId);
 
                                 strcpy(patients[patientCount].diagnosis,
-                                       "Not added");
+                                       "Not_added");
 
                                 patientCount++;
 
